@@ -28,7 +28,7 @@ export async function generateResponse(
     };
   }
 
-  const model = import.meta.env.VITE_GEMINI_MODEL ?? 'gemini-1.5-flash';
+  const model = import.meta.env.VITE_GEMINI_MODEL ?? 'gemini-3.6-flash';
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
 
   const contents = messages.map((m) => ({
